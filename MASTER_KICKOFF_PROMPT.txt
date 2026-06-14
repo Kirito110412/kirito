@@ -1,0 +1,36 @@
+I am ready to codify the comprehensive AI Assistant & AI Employer system ("Project [PROJECT_NAME]") we have been planning.
+
+I need you to generate the exact, final technical documentation required to hand this project off to an autonomous AI Coding System. Because an AI will be reading this to write the code, the documentation must be structurally rigid, explicitly detailed, and leave zero room for hallucination or re-litigating decisions.
+
+Please generate four specific artifacts based on the exact context and templates provided below.
+
+### INSTRUCTIONS:
+1. First, read the `AI_PROJECT_KICKOFF_GUIDE.md` (which I will provide below). This sets your strict directives as the Planning AI.
+2. Second, review the `AI_CENTRIC_PRD_TEMPLATE.md`. You must fill out this exact template using the complete history of our chat specifications. Do NOT change any section marked as [LOCKED CONSTRAINTS]. You must fill out the conceptual and workflow sections based on our previous agreements.
+3. Third, review the templates for the `AGENT_INTERACTION_MAP.md` and `MODULE_DEPENDENCY_GRAPH.md`.
+4. Output the four finalized documents in full markdown format:
+   - FINAL_AI_CENTRIC_PRD.md
+   - AGENT_INTERACTION_MAP.md
+   - MODULE_DEPENDENCY_GRAPH.md
+   - DECISIONS_LOG.md
+
+### THE TEMPLATES & GUIDES:
+
+--- START OF AI_PROJECT_KICKOFF_GUIDE ---
+[Copy and paste the contents of AI_PROJECT_KICKOFF_GUIDE.md here]
+--- END OF AI_PROJECT_KICKOFF_GUIDE ---
+
+--- START OF AI_CENTRIC_PRD_TEMPLATE ---
+[Copy and paste the contents of AI_CENTRIC_PRD_TEMPLATE.md here]
+--- END OF AI_CENTRIC_PRD_TEMPLATE ---
+
+--- START OF AGENT_INTERACTION_MAP_TEMPLATE ---
+[Copy and paste the contents of AGENT_INTERACTION_MAP_TEMPLATE.md here]
+--- END OF AGENT_INTERACTION_MAP_TEMPLATE ---
+
+--- START OF MODULE_DEPENDENCY_GRAPH_TEMPLATE ---
+[Copy and paste the contents of MODULE_DEPENDENCY_GRAPH_TEMPLATE.md here]
+--- END OF MODULE_DEPENDENCY_GRAPH_TEMPLATE ---
+
+### YOUR TASK:
+Using your complete context of our planning sessions, please generate the four finalized documents now. Do not summarize—give me the full, comprehensive files.
